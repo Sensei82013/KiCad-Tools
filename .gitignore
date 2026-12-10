@@ -1,0 +1,16 @@
+
+# Local tooling and caches
+.claude/
+__pycache__/
+*.pyc
+*.lck
+*-backups/
+fp-info-cache
+_autosave-*
+~*
+.DS_Store
+Thumbs.db
+.env
+*.env
+projects/Thermocouple_Logger/
+projects/Voltage DAQ/
