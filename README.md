@@ -124,3 +124,7 @@ the KiCad work:
    *Routing by script*), or merge it into an existing `.kicad_dru`.
 6. Run a baseline check on a copy (DRC with `--schematic-parity`, ERC) and record
    the result in the new `NOTES.md` log.
+
+## Better ways welcome
+
+These notes and scripts come out of real boards, mainly Chess and Musical Flyback. If you script KiCad too and know a better way to do something here, an [issue](https://github.com/Sensei82013/KiCad-Tools/issues) is very welcome, and so is a message on [LinkedIn](https://www.linkedin.com/in/tobi-spitz-58b64a1b7/).
